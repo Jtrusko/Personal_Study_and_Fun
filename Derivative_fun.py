@@ -1,0 +1,5 @@
+print('This is a dervative calculator')
+print('You will be asked to provide a simple equation.')
+d=input('Enter the equation.')
+l=len(d)
+print(l); print(d)

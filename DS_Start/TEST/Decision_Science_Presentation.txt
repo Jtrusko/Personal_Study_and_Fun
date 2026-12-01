@@ -1,0 +1,85 @@
+
+DECISION SCIENCE PRESENTATION
+From Data Silos to Collaborative Insights: The Human-Centric Approach
+
+Slide 1: TITLE
+From Data Silos to Collaborative Insights
+The Human-Centric Approach to Decision Science
+Presented by: Neil Truskolaski, Decision Science Team
+
+Slide 2: THE CHALLENGE
+Beyond Technical Skills
+• Standard toolkit: SQL, Python, ML, Analytics
+• Foundation skills, but don't solve every problem
+• Missing piece: Context - the "why" behind data
+• Data challenges are often human, not technical
+
+Slide 3: DATA SILOS PROBLEM
+"A data silo isn't just a database; it's a knowledge gap between departments."
+• Technical excellence alone cannot bridge knowledge gaps
+• Perfect SQL without context = educated guesses
+• The "lonely" data scientist problem
+• Cross-departmental collaboration unlocks insights
+
+Slide 4: PERSONAL JOURNEY
+The "Aha!" Moment: Talk to people, not just data
+Career Progression Through Collaboration:
+• Single-center CIS → Senior CIS → Decision Science
+• Each step enabled by domain expert conversations
+• Understanding business processes behind numbers
+• Building trust through genuine curiosity
+
+Slide 5: SCIENCE OF COLLABORATION
+Research-Backed Principles:
+• Informal Networks (Baker): Unofficial relationships > formal structures
+• Reciprocity (Cialdini): Genuine interest creates obligation to help
+• Boundary Spanning: "T-shaped professionals" bridge gaps
+
+Slide 6: NETWORK CENTRALITY
+• Colleagues = central nodes of institutional knowledge
+• Network centrality correlates with career success
+• Quality of informal networks > formal position
+• 25 connections → 150 second-degree → 800+ knowledge sources
+
+Slide 7: TOOLS VS HUMAN KNOWLEDGE
+• Search tools like Trunk = excellent starting points
+• Human knowledge provides story, context, meaning
+• Data → Knowledge → Insight progression
+• Best insights = Technical skills + Human understanding
+
+Slide 8: BUILDING NETWORKS
+3-Step Plan:
+1. Introduce Yourself: Understand other teams' work
+2. Ask "Why?": Understand processes and motivations  
+3. Offer Help: Make their job easier, create mutual benefit
+
+Key Question: "Who has the 'human data' for this problem?"
+
+Slide 9: IMPACT MEASUREMENT
+Research Statistics:
+• 35% better outcomes through collaboration
+• 67% more breakthrough insights in cross-functional teams
+• 25% faster promotion for network-rich individuals
+• 60% reduction in problem resolution time
+
+Slide 10: CALL TO ACTION
+Start Small, Think Big:
+• Consider human element first when stuck
+• Build one new cross-departmental relationship monthly
+• Turn data questions into process conversations
+"Most impactful data science requires collaborative, human-centric approach"
+
+Slide 11: CONCLUSION
+Key Takeaways:
+• Technical skills necessary but not sufficient
+• Human networks provide context for actionable insights
+• Genuine curiosity and reciprocity are foundations of collaboration
+"My journey was not just learning SQL; it was learning Oak Street from its people"
+
+Slide 12: REFERENCES
+• Baker, Wayne E. Networking Smart. McGraw-Hill, 2000.
+• Cialdini, Robert B. Influence: The Psychology of Persuasion. Harper Business, 2006.
+• Cross, Rob, and Andrew Parker. The Hidden Power of Social Networks. Harvard Business Review Press, 2004.
+• Hansen, Morten T. "The Search-Transfer Problem." Administrative Science Quarterly, 1999.
+• Burt, Ronald S. "Structural Holes and Good Ideas." American Journal of Sociology, 2004.
+• Reagans, Ray, and Bill McEvily. "Network Structure and Knowledge Transfer." Administrative Science Quarterly, 2003.
